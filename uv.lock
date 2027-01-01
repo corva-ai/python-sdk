@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.11, <4.0"
 
 [[package]]
@@ -228,7 +228,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "coverage", marker = "extra == 'dev'", specifier = "==7.6.1" },
-    { name = "fakeredis", specifier = ">=2.30.0,<2.32.0" },
+    { name = "fakeredis", specifier = ">=2.42.1,<2.43.0" },
     { name = "freezegun", marker = "extra == 'dev'", specifier = "==1.5.1" },
     { name = "mypy", marker = "extra == 'dev'", specifier = ">=1.10,<2" },
     { name = "pydantic", specifier = ">=2.0,<3.0" },
@@ -356,15 +356,15 @@ wheels = [
 
 [[package]]
 name = "fakeredis"
-version = "2.31.3"
+version = "2.42.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "redis" },
     { name = "sortedcontainers" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/96/1e/27170815a9768d2eaf72e66dfad38047b55ea278df84b539ad0045ca1538/fakeredis-2.31.3.tar.gz", hash = "sha256:76dfb92855f0787a4936a5b4fdb1905c5909ec790e62dff2b8896b412905deb0", size = 170984, upload-time = "2025-09-22T12:24:54.471Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/45/48/da98e7e1fd2e4bee9c099c7fc733aeed87a370764f7cf639ebeb0815e7a7/fakeredis-2.42.1.tar.gz", hash = "sha256:bf331e11129a98bc7023f5781bf746115d80f012b6bd3dccb7deb3af06f15824", size = 402071, upload-time = "2026-12-28T18:36:02.477Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/07/d6/7cad31e16b7d8343ed7abf5ddb039a063b32a300def1aa487d91b4a5c831/fakeredis-2.31.3-py3-none-any.whl", hash = "sha256:12aa54a3fb00984c18b28956addb91683aaf55b2dc2ef4b09d49bd481032e57a", size = 118398, upload-time = "2025-09-22T12:24:52.751Z" },
+    { url = "https://files.pythonhosted.org/packages/a9/47/908acd67d67ba801b4f4c2689b3e7de7d9290b792eae72638af73b6e6b6f/fakeredis-2.42.1-py3-none-any.whl", hash = "sha256:10ef338dba186cadaca2ca350f28317f625bcef2e38e4138a6fa805f00566cf0", size = 240823, upload-time = "2026-12-28T18:36:00.807Z" },
 ]
 
 [[package]]
